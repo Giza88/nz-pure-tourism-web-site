@@ -1,168 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tourism in New Zealand - Image Gallery</title>
-    <style>
-        /* Basic Styling */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f0f4f8;
-        }
-
-        /* Navigation Bar */
-        nav {
-            background-color: #2c3e50;
-            padding: 15px;
-            text-align: center;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-        }
-
-        nav ul {
-            list-style-type: none;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-        }
-
-        nav ul li {
-            display: inline;
-        }
-
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-            font-size: 1.2em;
-            padding: 10px 20px;
-            transition: background-color 0.3s;
-        }
-
-        nav ul li a:hover {
-            background-color: #0f3830;
-            border-radius: 5px;
-        }
-
-        /* Body Section */
-        .container {
-            padding: 100px 20px;
-            background-color: #eef1f4;
-            text-align: center;
-        }
-
-        /* Content Section - Narrower */
-        .content {
-            max-width: 800px;
-            margin: 0 auto;
-            background-color: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-        }
-
-        /* Image Gallery Section */
-        .gallery-container {
-            max-width: 100%;
-            margin: 20px auto;
-            overflow: hidden;
-        }
-
-        .gallery {
-            display: flex;
-            overflow-x: auto;
-            scroll-behavior: smooth;
-            gap: 10px;
-            padding: 10px;
-        }
-
-        .gallery img {
-            width: 400px;
-            height: 300px;
-            object-fit: cover;
-            border-radius: 10px;
-            transition: transform 0.3s;
-        }
-
-        .gallery img:hover {
-            transform: scale(1.05);
-        }
-
-        /* Hide scrollbar */
-        .gallery::-webkit-scrollbar {
-            display: none;
-        }
-
-        .gallery {
-            -ms-overflow-style: none;  /* IE and Edge */
-            scrollbar-width: none;  /* Firefox */
-        }
-
-        /* Footer Section */
-        footer {
-            background-color: #2c3e50;
-            color: white;
-            padding: 10px;
-            text-align: center;
-            position: fixed;
-            width: 100%;
-            bottom: 0;
-        }
-
-        footer p {
-            margin: 0;
-        }
-    </style>
-</head>
-
-<body>
-
-    <!-- Navigation Bar -->
-    <nav>
-        <ul>
-            <li><a href="index2.html">Home</a></li>
-            <li><a href="Parallex.html">About Us</a></li>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destinations | Pure NZ Journeys</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="index.html">Pure NZ Journeys</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+        <nav aria-label="Primary">
+          <ul class="nav-links" id="primary-nav">
+            <li><a href="index.html">Home</a></li>
             <li><a href="imagegallery.html">Destinations</a></li>
-            <li><a href="ThemePage.html">Theme</a></li>
-            <li><a href="VideoPage.html">Activities</a></li>
-            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="ThemePage.html">Tours</a></li>
+            <li><a href="VideoPage.html">Experiences</a></li>
+            <li><a href="hobbies.html">Adventure</a></li>
             <li><a href="placetovist.html">Travel Tips</a></li>
-            <li><a href="ReferencesPage.html">ReferencesPage</a></li>
-        </ul>
-    </nav>
+            <li><a href="Parallex.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="ReferencesPage.html">References</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-    <!-- Body Section -->
-    <div class="container">
-
-        <!-- Content Section -->
-        <div class="content">
-            <h1>New Zealand Tourist Destinations</h1>
-            <p>Explore the most beautiful and iconic tourist destinations of New Zealand. Scroll through our gallery to see stunning images from across the country.</p>
-
-            <!-- Image Gallery -->
-            <div class="gallery-container">
-                <div class="gallery">
-                    <img src="Images/R.jpec:\Users\Stefa\Web Site\web_site_tourism.html\new-zealand-milford-sound-mitre-peak-fiordland-national-park-iStock-991837920.jpgg" alt="Milford Sound">
-                    <img src="Images/Bay of Islands.jpeg" alt="Hobbiton">
-                    <img src="Images/Queenstown.jpg" alt="Queenstown">
-                    <img src="Images/TongariroNationalPark.jpeg" alt="Tongariro National Park">
-                    <img src="Images/new-zealand-milford-sound-mitre-peak-fiordland-national-park-iStock-991837920.jpg" alt="Waiheke Island">
-                </div>
-            </div>
+    <main>
+      <section
+        class="hero"
+        style="--hero-image: url('Images/Bay of Islands.jpeg')"
+      >
+        <div class="container hero__content">
+          <span class="badge">Destinations</span>
+          <h1>Iconic places across New Zealand</h1>
+          <p>
+            From alpine peaks to geothermal valleys, explore the landscapes and
+            communities that make Aotearoa unforgettable.
+          </p>
         </div>
-    </div>
+      </section>
 
-    <!-- Footer Section -->
-    <footer>
-        <p>&copy; 2025 Pure NZ. All rights reserved.</p>
+      <section class="section">
+        <div class="container">
+          <h2>Signature stops</h2>
+          <p class="lead">
+            Build your itinerary with these must-see regions and experiences.
+          </p>
+          <div class="grid grid-3">
+            <article class="card">
+              <img
+                src="Images/new-zealand-milford-sound-mitre-peak-fiordland-national-park-iStock-991837920.jpg"
+                alt="Milford Sound fjord"
+              />
+              <h3>Milford Sound</h3>
+              <p>Waterfalls, fjords, and iconic cruises in Fiordland.</p>
+            </article>
+            <article class="card">
+              <img src="Images/Queenstown.jpg" alt="Queenstown mountain view" />
+              <h3>Queenstown</h3>
+              <p>Adventure capital with lakefront dining and alpine hikes.</p>
+            </article>
+            <article class="card">
+              <img src="Images/Rotorua.jpg" alt="Rotorua geothermal pools" />
+              <h3>Rotorua</h3>
+              <p>Geothermal parks and cultural performances.</p>
+            </article>
+            <article class="card">
+              <img src="Images/Bay of Islands.jpeg" alt="Bay of Islands beach" />
+              <h3>Bay of Islands</h3>
+              <p>Island hopping, sailing, and coastal heritage.</p>
+            </article>
+            <article class="card">
+              <img
+                src="Images/TongariroNationalPark.jpeg"
+                alt="Tongariro National Park"
+              />
+              <h3>Tongariro National Park</h3>
+              <p>Volcanic landscapes and the famous alpine crossing.</p>
+            </article>
+            <article class="card">
+              <img src="Images/cave.jpg" alt="Waitomo cave glowworms" />
+              <h3>Waitomo Caves</h3>
+              <p>Glowworm-lit caverns and underground river tours.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <strong>Pure NZ Journeys</strong>
+        <p class="small">
+          Curated tourism guides for Aotearoa | &copy; 2026 Pure NZ.
+        </p>
+      </div>
     </footer>
-
-</body>
-
+    <script src="js/site.js"></script>
+  </body>
 </html>

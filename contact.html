@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Pure NZ Journeys</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="index.html">Pure NZ Journeys</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          Menu
+        </button>
+        <nav aria-label="Primary">
+          <ul class="nav-links" id="primary-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="imagegallery.html">Destinations</a></li>
+            <li><a href="ThemePage.html">Tours</a></li>
+            <li><a href="VideoPage.html">Experiences</a></li>
+            <li><a href="hobbies.html">Adventure</a></li>
+            <li><a href="placetovist.html">Travel Tips</a></li>
+            <li><a href="Parallex.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="ReferencesPage.html">References</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="hero"
+        style="--hero-image: url('Images/Queenstown.jpg')"
+      >
+        <div class="container hero__content">
+          <span class="badge">Contact</span>
+          <h1>Plan your journey with us</h1>
+          <p>
+            Tell us about your travel goals and we will help shape an itinerary
+            that fits your style, timing, and must-see destinations.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Send us your travel ideas</h2>
+          <p class="lead">
+            This is a simple form layout for portfolio purposes. No data is
+            stored or sent.
+          </p>
+
+          <form class="form" action="#" method="post">
+            <div class="form-row">
+              <div>
+                <label for="full-name">Full name</label>
+                <input id="full-name" name="full-name" type="text" required />
+              </div>
+              <div>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label for="travel-month">Preferred travel month</label>
+                <input id="travel-month" name="travel-month" type="month" />
+              </div>
+              <div>
+                <label for="trip-style">Travel style</label>
+                <select id="trip-style" name="trip-style">
+                  <option value="adventure">Adventure</option>
+                  <option value="culture">Culture & heritage</option>
+                  <option value="relax">Relaxed coastal</option>
+                  <option value="mixed">Mixed highlights</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message">Trip notes</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell us your must-see spots, budget range, and travel pace."
+              ></textarea>
+            </div>
+
+            <button class="button" type="submit">Send request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <strong>Pure NZ Journeys</strong>
+        <p class="small">
+          Curated tourism guides for Aotearoa | &copy; 2026 Pure NZ.
+        </p>
+      </div>
+    </footer>
+    <script src="js/site.js"></script>
+  </body>
+</html>
